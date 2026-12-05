@@ -109,7 +109,7 @@ export default function HomePage() {
       />
 
       {/* Hero Section */}
-      <section className="relative w-full h-[78vh] min-h-[520px] max-h-[780px] overflow-hidden bg-[#141413]">
+      <section className="relative w-full h-[56vh] min-h-[380px] sm:h-[75vh] sm:min-h-[520px] max-h-[780px] overflow-hidden bg-[#141413]">
         <Image
           src={HERO_IMAGE}
           alt="تشكيلة نور أكرم الجديدة"
@@ -120,7 +120,7 @@ export default function HomePage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#141413]/90 via-[#141413]/35 to-transparent" />
 
-        <div className="relative z-10 max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex flex-col justify-end pb-14 sm:pb-20">
+        <div className="relative z-10 max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex flex-col justify-end pb-8 sm:pb-20">
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-1.5 bg-[#faf8f5]/15 backdrop-blur-md text-[#faf8f5] text-xs font-medium px-3.5 py-1.5 rounded-full border border-white/20 mb-4">
               <Sparkles className="w-3.5 h-3.5 text-[#c49a6c]" />
