@@ -18,6 +18,16 @@ export const metadata: Metadata = {
   title: "نور أكرم | NOUR AKRAM — أزياء فاخرة وعصرية",
   description:
     "متجر نور أكرم للأزياء العصرية والفاخرة. تشكيلة مختارة من المعاطف، الجواكت، البليزرات، والملابس اليومية بتصاميم راقية.",
+  icons: {
+    icon: "/logo.jpg",
+    apple: "/logo.jpg",
+  },
+  openGraph: {
+    title: "نور أكرم | NOUR AKRAM — أزياء فاخرة وعصرية",
+    description:
+      "متجر نور أكرم للأزياء العصرية والفاخرة. تشكيلة مختارة من المعاطف، الجواكت، البليزرات، والملابس اليومية بتصاميم راقية.",
+    images: ["/logo.jpg"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
