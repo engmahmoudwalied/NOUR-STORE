@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import { Heart, Eye, ShoppingBag } from "lucide-react";
 import { Product } from "../data/products";
@@ -19,12 +20,15 @@ export default function ProductCard({
   onQuickView,
   onQuickAdd,
 }: ProductCardProps) {
+  const [activeColorIdx, setActiveColorIdx] = useState(0);
+  const currentImage = product.colors[activeColorIdx]?.image || product.image;
+
   return (
     <div className="group flex flex-col">
       {/* Image Container */}
       <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl bg-[#f2eee8]">
         <Image
-          src={product.image}
+          src={currentImage}
           alt={product.name}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -74,12 +78,19 @@ export default function ProductCard({
       <div className="mt-3.5 flex flex-col gap-1">
         <div className="flex items-center justify-between text-xs text-[#6e6a64]">
           <span>{product.categoryLabel}</span>
-          <div className="flex items-center gap-1">
-            {product.colors.map((c) => (
-              <span
+          <div className="flex items-center gap-1.5">
+            {product.colors.map((c, idx) => (
+              <button
                 key={c.hex}
+                type="button"
+                onClick={() => setActiveColorIdx(idx)}
                 title={c.name}
-                className="w-3 h-3 rounded-full border border-[#141413]/20"
+                aria-label={`اختر لون ${c.name}`}
+                className={`w-3.5 h-3.5 rounded-full border transition-transform cursor-pointer ${
+                  activeColorIdx === idx
+                    ? "border-[#141413] scale-110 ring-1 ring-[#c49a6c]"
+                    : "border-[#141413]/20"
+                }`}
                 style={{ backgroundColor: c.hex }}
               />
             ))}

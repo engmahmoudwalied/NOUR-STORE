@@ -8,7 +8,7 @@ export interface Product {
   originalPrice?: number;
   image: string;
   badge?: string;
-  colors: { name: string; hex: string }[];
+  colors: { name: string; hex: string; image?: string }[];
   sizes: string[];
   description: string;
   material: string;
@@ -41,9 +41,24 @@ export const PRODUCTS: Product[] = [
       "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80",
     badge: "الأكثر مبيعاً",
     colors: [
-      { name: "بيج رملي", hex: "#c8b094" },
-      { name: "أسود فحمي", hex: "#1c1c1b" },
-      { name: "بني داكن", hex: "#4a3728" },
+      {
+        name: "بيج رملي",
+        hex: "#c8b094",
+        image:
+          "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "أسود فحمي",
+        hex: "#1c1c1b",
+        image:
+          "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "بني داكن",
+        hex: "#4a3728",
+        image:
+          "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["S", "M", "L", "XL"],
     description:
@@ -61,8 +76,18 @@ export const PRODUCTS: Product[] = [
       "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
     badge: "إصدار محدود",
     colors: [
-      { name: "أسود", hex: "#141413" },
-      { name: "بني عتيق", hex: "#5c3a21" },
+      {
+        name: "أسود",
+        hex: "#141413",
+        image:
+          "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "بني عتيق",
+        hex: "#5c3a21",
+        image:
+          "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["S", "M", "L", "XL"],
     description:
@@ -81,9 +106,24 @@ export const PRODUCTS: Product[] = [
       "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
     badge: "جديد",
     colors: [
-      { name: "عاجي", hex: "#ede6dc" },
-      { name: "رمادي", hex: "#7d7a74" },
-      { name: "أسود", hex: "#181817" },
+      {
+        name: "عاجي",
+        hex: "#ede6dc",
+        image:
+          "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "رمادي",
+        hex: "#7d7a74",
+        image:
+          "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "أسود",
+        hex: "#181817",
+        image:
+          "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["XS", "S", "M", "L"],
     description:
@@ -101,9 +141,24 @@ export const PRODUCTS: Product[] = [
       "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
     badge: "الأكثر مبيعاً",
     colors: [
-      { name: "أوف وايت", hex: "#f0ede6" },
-      { name: "فحمي", hex: "#2b2a29" },
-      { name: "زيتوني", hex: "#4f5845" },
+      {
+        name: "أوف وايت",
+        hex: "#f0ede6",
+        image:
+          "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "فحمي",
+        hex: "#2b2a29",
+        image:
+          "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "زيتوني",
+        hex: "#4f5845",
+        image:
+          "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["S", "M", "L", "XL", "XXL"],
     description:
@@ -120,8 +175,18 @@ export const PRODUCTS: Product[] = [
     image:
       "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
     colors: [
-      { name: "أزرق نيلي", hex: "#2f435a" },
-      { name: "أسود مغسول", hex: "#262626" },
+      {
+        name: "أزرق نيلي",
+        hex: "#2f435a",
+        image:
+          "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "أسود مغسول",
+        hex: "#262626",
+        image:
+          "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["S", "M", "L", "XL"],
     description:
@@ -139,9 +204,24 @@ export const PRODUCTS: Product[] = [
       "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
     badge: "جديد",
     colors: [
-      { name: "أبيض ناصع", hex: "#ffffff" },
-      { name: "أسود", hex: "#141413" },
-      { name: "بيج", hex: "#d6cab8" },
+      {
+        name: "أبيض ناصع",
+        hex: "#ffffff",
+        image:
+          "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "أسود",
+        hex: "#141413",
+        image:
+          "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "بيج",
+        hex: "#d6cab8",
+        image:
+          "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
     description:
@@ -160,8 +240,18 @@ export const PRODUCTS: Product[] = [
       "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80",
     badge: "إصدار محدود",
     colors: [
-      { name: "أسود", hex: "#141413" },
-      { name: "شمبانيا", hex: "#dfd1be" },
+      {
+        name: "أسود",
+        hex: "#141413",
+        image:
+          "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "شمبانيا",
+        hex: "#dfd1be",
+        image:
+          "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["XS", "S", "M", "L"],
     description:
@@ -178,9 +268,24 @@ export const PRODUCTS: Product[] = [
     image:
       "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
     colors: [
-      { name: "كحلي", hex: "#1f2a3c" },
-      { name: "رمادي فاتح", hex: "#b8b5ae" },
-      { name: "كريمي", hex: "#ede7dc" },
+      {
+        name: "كحلي",
+        hex: "#1f2a3c",
+        image:
+          "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "رمادي فاتح",
+        hex: "#b8b5ae",
+        image:
+          "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=900&q=80",
+      },
+      {
+        name: "كريمي",
+        hex: "#ede7dc",
+        image:
+          "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+      },
     ],
     sizes: ["S", "M", "L", "XL"],
     description:

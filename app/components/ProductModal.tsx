@@ -31,7 +31,10 @@ export default function ProductModal({
   if (!product) return null;
 
   const activeSize = selectedSize || product.sizes[1] || product.sizes[0];
-  const activeColor = selectedColor || product.colors[0].name;
+  const activeColorObj =
+    product.colors.find((c) => c.name === selectedColor) || product.colors[0];
+  const activeColor = activeColorObj.name;
+  const activeImage = activeColorObj.image || product.image;
 
   const handleAdd = () => {
     onAddToCart(product, activeSize, activeColor);
@@ -58,11 +61,11 @@ export default function ProductModal({
         {/* Image */}
         <div className="relative h-64 sm:h-80 md:h-auto md:min-h-[460px] w-full bg-[#f2eee8] shrink-0">
           <Image
-            src={product.image}
-            alt={product.name}
+            src={activeImage}
+            alt={`${product.name} - ${activeColor}`}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover object-center"
+            className="object-cover object-center transition-all duration-300"
           />
         </div>
 
