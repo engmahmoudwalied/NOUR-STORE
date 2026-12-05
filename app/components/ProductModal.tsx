@@ -31,34 +31,34 @@ export default function ProductModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-3 sm:p-4"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-3xl bg-[#faf8f5] rounded-3xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-2"
+        className="relative w-full max-w-3xl max-h-[92vh] overflow-y-auto bg-[#faf8f5] rounded-2xl sm:rounded-3xl shadow-2xl grid grid-cols-1 md:grid-cols-2"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           onClick={onClose}
           aria-label="إغلاق"
-          className="absolute top-4 left-4 z-10 w-9 h-9 rounded-full bg-[#faf8f5]/90 backdrop-blur-sm flex items-center justify-center text-[#141413] hover:bg-white transition-colors cursor-pointer shadow"
+          className="absolute top-3 left-3 sm:top-4 sm:left-4 z-10 w-9 h-9 rounded-full bg-[#faf8f5]/90 backdrop-blur-sm flex items-center justify-center text-[#141413] hover:bg-white transition-colors cursor-pointer shadow"
         >
           <X className="w-5 h-5" />
         </button>
 
         {/* Image */}
-        <div className="relative aspect-[3/4] md:aspect-auto md:min-h-[460px] bg-[#f2eee8]">
+        <div className="relative h-64 sm:h-80 md:h-auto md:min-h-[460px] w-full bg-[#f2eee8] shrink-0">
           <Image
             src={product.image}
             alt={product.name}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover"
+            className="object-cover object-center"
           />
         </div>
 
         {/* Details */}
-        <div className="p-6 sm:p-8 flex flex-col justify-between gap-6">
+        <div className="p-5 sm:p-8 flex flex-col justify-between gap-5">
           <div>
             <span className="text-xs font-medium text-[#c49a6c] tracking-wide">
               {product.categoryLabel}

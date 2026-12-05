@@ -51,8 +51,8 @@ export default function ProductCard({
           />
         </button>
 
-        {/* Hover Action Bar */}
-        <div className="absolute inset-x-3 bottom-3 flex items-center gap-2 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+        {/* Action Bar (always visible on mobile, hover on desktop) */}
+        <div className="absolute inset-x-3 bottom-3 flex items-center gap-2 opacity-100 md:opacity-0 md:translate-y-2 md:group-hover:opacity-100 md:group-hover:translate-y-0 transition-all duration-300">
           <button
             onClick={() => onQuickAdd(product)}
             className="flex-1 bg-[#141413] text-[#faf8f5] text-xs font-semibold py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 hover:bg-[#2a2927] transition-colors cursor-pointer shadow-lg"
