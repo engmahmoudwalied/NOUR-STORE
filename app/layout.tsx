@@ -15,6 +15,7 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://nour-store-iota.vercel.app"),
   title: "نور أكرم | NOUR AKRAM — أزياء فاخرة وعصرية",
   description:
     "متجر نور أكرم للأزياء العصرية والفاخرة. تشكيلة مختارة من المعاطف، الجواكت، البليزرات، والملابس اليومية بتصاميم راقية.",
@@ -23,6 +24,23 @@ export const metadata: Metadata = {
     apple: "/logo.jpg",
   },
   openGraph: {
+    type: "website",
+    url: "https://nour-store-iota.vercel.app",
+    siteName: "نور أكرم | NOUR AKRAM",
+    title: "نور أكرم | NOUR AKRAM — أزياء فاخرة وعصرية",
+    description:
+      "متجر نور أكرم للأزياء العصرية والفاخرة. تشكيلة مختارة من المعاطف، الجواكت، البليزرات، والملابس اليومية بتصاميم راقية.",
+    images: [
+      {
+        url: "/logo.jpg",
+        width: 800,
+        height: 800,
+        alt: "نور أكرم | NOUR AKRAM",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
     title: "نور أكرم | NOUR AKRAM — أزياء فاخرة وعصرية",
     description:
       "متجر نور أكرم للأزياء العصرية والفاخرة. تشكيلة مختارة من المعاطف، الجواكت، البليزرات، والملابس اليومية بتصاميم راقية.",
