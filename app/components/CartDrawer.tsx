@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { X, Plus, Minus, Trash2, ShoppingBag, CheckCircle2 } from "lucide-react";
 import { Product } from "../data/products";
@@ -30,6 +30,15 @@ export default function CartDrawer({
   onClearCart,
 }: CartDrawerProps) {
   const [checkedOut, setCheckedOut] = useState(false);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [isOpen]);
 
   if (!isOpen) return null;
 
@@ -97,7 +106,7 @@ export default function CartDrawer({
         )}
 
         {/* Body */}
-        <div className="flex-1 overflow-y-auto p-5">
+        <div className="flex-1 overflow-y-auto overscroll-contain p-5">
           {checkedOut ? (
             <div className="h-full flex flex-col items-center justify-center text-center gap-3">
               <CheckCircle2 className="w-14 h-14 text-emerald-600" />

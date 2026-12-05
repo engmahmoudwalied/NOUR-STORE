@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { X, ShoppingBag, Check } from "lucide-react";
 import { Product } from "../data/products";
@@ -19,6 +19,15 @@ export default function ProductModal({
   const [selectedSize, setSelectedSize] = useState<string>("");
   const [selectedColor, setSelectedColor] = useState<string>("");
 
+  useEffect(() => {
+    if (!product) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [product]);
+
   if (!product) return null;
 
   const activeSize = selectedSize || product.sizes[1] || product.sizes[0];
@@ -35,7 +44,7 @@ export default function ProductModal({
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-3xl max-h-[92vh] overflow-y-auto bg-[#faf8f5] rounded-2xl sm:rounded-3xl shadow-2xl grid grid-cols-1 md:grid-cols-2"
+        className="relative w-full max-w-3xl max-h-[92vh] overflow-y-auto overscroll-contain bg-[#faf8f5] rounded-2xl sm:rounded-3xl shadow-2xl grid grid-cols-1 md:grid-cols-2"
         onClick={(e) => e.stopPropagation()}
       >
         <button
