@@ -32,7 +32,7 @@ export default function ProductCard({
           alt={product.name}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-          className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+          className="object-contain object-center p-2 transition-transform duration-700 ease-out group-hover:scale-105"
         />
 
         {/* Badge */}

@@ -59,13 +59,13 @@ export default function ProductModal({
         </button>
 
         {/* Image */}
-        <div className="relative h-64 sm:h-80 md:h-auto md:min-h-[460px] w-full bg-[#f2eee8] shrink-0">
+        <div className="relative h-72 sm:h-96 md:h-auto md:min-h-[460px] w-full bg-[#f2eee8] shrink-0">
           <Image
             src={activeImage}
             alt={`${product.name} - ${activeColor}`}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            className="object-cover object-center transition-all duration-300"
+            className="object-contain object-center p-2 transition-all duration-300"
           />
         </div>
 
